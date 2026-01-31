@@ -1,0 +1,7 @@
+{
+  "name": "Spectra-OS: Ghost Hunter",
+  "description": "A high-fidelity ghost hunting simulation interface that explores various visual representations of paranormal entities using CSS filters, blend modes, and particle effects.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
